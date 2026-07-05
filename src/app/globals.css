@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* White-label: change these two to rebrand. */
+  --brand: #6366f1;
+  --brand-fg: #ffffff;
+}
+
+html,
+body {
+  background: #0f172a; /* slate-950 */
+  color: #e2e8f0;
+}
